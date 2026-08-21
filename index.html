@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vinayak Glass & Aluminium Works - Professional glass and aluminium work in Jodhpur. Doors, windows, partitions, toughened glass, shower glass, railings and more.">
+  <meta name="keywords" content="glass work Jodhpur, aluminium work Jodhpur, aluminium windows Jodhpur, glass doors Jodhpur, glass partition Jodhpur, toughened glass Jodhpur">
+  <meta name="theme-color" content="#0b1f3a">
+  <title>Vinayak Glass & Aluminium Works | Jodhpur</title>
+  <style>
+    :root{--navy:#0b1f3a;--blue:#145dcc;--gold:#e8ae00;--light:#f5f8fc;--text:#182333;--muted:#64748b;--white:#fff}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Arial,Helvetica,sans-serif;color:var(--text);line-height:1.6;background:#fff}
+    a{text-decoration:none;color:inherit}
+    .top{background:var(--navy);color:#fff;font-size:13px;padding:8px 5%;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    header{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 3px 18px #00000012}
+    .nav{max-width:1200px;margin:auto;min-height:78px;padding:8px 5%;display:flex;align-items:center;justify-content:space-between;gap:25px}
+    .logo{height:62px;width:auto;object-fit:contain}
+    .links{display:flex;align-items:center;gap:24px;font-size:14px;font-weight:600}
+    .links a:hover{color:var(--blue)}
+    .quote{background:var(--blue);color:#fff;padding:12px 20px;border-radius:7px;font-weight:700}
+    .menu{display:none;border:0;background:none;font-size:28px}
+    .hero{min-height:590px;background:linear-gradient(90deg,#061221dd,#06122155),url('https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1800&q=85') center/cover;display:flex;align-items:center}
+    .hero-inner{max-width:1200px;width:100%;margin:auto;padding:80px 5%;color:#fff}
+    .eyebrow{color:#ffd21a;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+    h1{font-size:clamp(42px,6vw,78px);line-height:1.03;margin:10px 0}
+    .hero h2{font-size:clamp(25px,3vw,43px);color:#ffc400;margin-bottom:10px}
+    .hero p{font-size:19px;max-width:650px}
+    .buttons{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 24px;border-radius:7px;font-weight:700}
+    .btn-blue{background:#1266db;color:#fff}.btn-green{background:#1bb65b;color:#fff}.btn-light{background:#fff;color:var(--navy)}
+    section{padding:75px 5%}
+    .wrap{max-width:1200px;margin:auto}
+    .section-head{text-align:center;margin-bottom:35px}
+    .section-head small{color:var(--blue);font-weight:800;letter-spacing:2px}
+    .section-head h2{font-size:36px;margin-top:5px}
+    .section-head p{color:var(--muted);max-width:700px;margin:8px auto}
+    .services{background:#fff}
+    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .card{background:#fff;border:1px solid #e3eaf2;border-radius:12px;padding:26px 20px;box-shadow:0 8px 24px #0b1f3a0c;transition:.25s}
+    .card:hover{transform:translateY(-5px);box-shadow:0 15px 30px #0b1f3a18}
+    .icon{width:48px;height:48px;border-radius:12px;background:#eaf2ff;color:var(--blue);display:grid;place-items:center;font-size:23px;margin-bottom:14px}
+    .card h3{font-size:18px;margin-bottom:7px}.card p{color:var(--muted);font-size:14px}
+    .band{background:var(--light)}
+    .about{display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center}
+    .about h2{font-size:40px;margin:8px 0 15px}.about p{color:var(--muted);margin-bottom:15px}
+    .checks{display:grid;gap:10px;margin-top:20px}.checks div{font-weight:600}.checks span{color:#138a45;margin-right:8px}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:25px}
+    .stat{background:#fff;border:1px solid #e1e8f1;border-radius:10px;padding:20px;text-align:center}.stat strong{font-size:28px;color:var(--blue);display:block}
+    .visual{min-height:360px;border-radius:18px;background:linear-gradient(135deg,#0b1f3a,#1d4f96);display:grid;place-items:center;color:#fff;padding:25px;text-align:center}
+    .visual .glass{border:2px solid #ffffff70;width:80%;height:250px;position:relative;background:linear-gradient(120deg,#ffffff20,#ffffff04)}
+    .glass:before,.glass:after{content:"";position:absolute;background:#ffffff70}.glass:before{width:2px;height:100%;left:50%}.glass:after{height:2px;width:100%;top:50%}
+    .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .project{height:250px;border-radius:12px;overflow:hidden;background:#dce7f5;position:relative}
+    .project img{width:100%;height:100%;object-fit:cover}
+    .project span{position:absolute;left:0;right:0;bottom:0;background:#07182dcc;color:#fff;padding:12px;font-weight:700}
+    .reviews{background:var(--navy);color:#fff}.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.review{background:#ffffff10;border:1px solid #ffffff1c;border-radius:12px;padding:24px}.stars{color:#ffd21a;font-size:20px}.review p{margin:10px 0;color:#e4eaf2}
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:35px}.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}.form input,.form select,.form textarea{width:100%;padding:14px;border:1px solid #d7e0eb;border-radius:8px;font:inherit}.form textarea{grid-column:1/-1;min-height:130px;resize:vertical}.form .full{grid-column:1/-1}
+    .contact-info{background:var(--light);padding:30px;border-radius:15px}.contact-item{display:flex;gap:13px;margin:18px 0}.contact-item b{display:block}.contact-item span{color:var(--muted)}
+    footer{background:#06172c;color:#fff;padding:45px 5% 20px}.foot{max-width:1200px;margin:auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}.foot h3{margin-bottom:12px}.foot p,.foot a{color:#c7d2e0;font-size:14px}.foot a{display:block;margin:6px 0}.copy{max-width:1200px;margin:30px auto 0;border-top:1px solid #ffffff20;padding-top:15px;text-align:center;color:#aebbd0;font-size:13px}
+    .whatsapp{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#1bb65b;color:#fff;display:grid;place-items:center;font-size:28px;box-shadow:0 8px 25px #0004;z-index:30}
+    @media(max-width:900px){.links{display:none}.menu{display:block}.grid{grid-template-columns:repeat(2,1fr)}.about,.contact{grid-template-columns:1fr}.projects,.review-grid{grid-template-columns:1fr 1fr}.foot{grid-template-columns:1fr 1fr}}
+    @media(max-width:600px){.top{justify-content:center}.nav{min-height:70px}.logo{height:53px}.hero{min-height:560px}.hero-inner{padding:70px 5%}section{padding:55px 5%}.grid,.projects,.review-grid,.foot{grid-template-columns:1fr}.form{grid-template-columns:1fr}.form textarea,.form .full{grid-column:auto}.about h2{font-size:32px}.section-head h2{font-size:30px}}
+  </style>
+</head>
+<body>
+  <div class="top">
+    <span>📍 Jodhpur, Rajasthan</span>
+    <span>Welcome to Vinayak Glass & Aluminium Works</span>
+    <span>📞 +91 96604 34421</span>
+  </div>
+
+  <header>
+    <nav class="nav">
+      <a href="#home"><img class="logo" src="logo.png" alt="Vinayak Glass & Aluminium Works"></a>
+      <div class="links">
+        <a href="#home">Home</a><a href="#about">About Us</a><a href="#services">Services</a><a href="#work">Our Work</a><a href="#why">Why Choose Us</a><a href="#contact">Contact</a>
+        <a class="quote" href="#contact">GET FREE QUOTE</a>
+      </div>
+      <button class="menu" onclick="document.querySelector('.links').style.display=document.querySelector('.links').style.display==='flex'?'none':'flex'">☰</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="eyebrow">Jodhpur • Rajasthan</div>
+        <h1>VINAYAK</h1>
+        <h2>GLASS & ALUMINIUM WORKS</h2>
+        <p>Quality glass and aluminium solutions for homes, shops, offices and commercial projects. Professional work, neat finishing and reliable service.</p>
+        <div class="buttons">
+          <a class="btn btn-blue" href="tel:+919660434421">📞 CALL NOW</a>
+          <a class="btn btn-green" href="https://wa.me/919660434421?text=Hello%20Vinayak%20Glass%20%26%20Aluminium%20Works,%20I%20need%20a%20quotation." target="_blank">💬 WHATSAPP NOW</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services">
+      <div class="wrap">
+        <div class="section-head"><small>OUR SERVICES</small><h2>Glass & Aluminium Services</h2><p>Complete solutions for residential, commercial and office requirements in Jodhpur.</p></div>
+        <div class="grid">
+          <div class="card"><div class="icon">▣</div><h3>Aluminium Doors & Windows</h3><p>Strong, stylish and low-maintenance aluminium doors and windows.</p></div>
+          <div class="card"><div class="icon">◇</div><h3>Glass Doors</h3><p>Modern glass doors for homes, offices and commercial spaces.</p></div>
+          <div class="card"><div class="icon">▤</div><h3>Glass Windows</h3><p>Clean and elegant glass window solutions with professional fitting.</p></div>
+          <div class="card"><div class="icon">▥</div><h3>Aluminium Partition</h3><p>Practical aluminium partition solutions for rooms and workplaces.</p></div>
+          <div class="card"><div class="icon">▥</div><h3>Office Glass Partition</h3><p>Modern partitions that give offices an open, premium look.</p></div>
+          <div class="card"><div class="icon">◫</div><h3>Shower Glass</h3><p>Neat shower glass installations for contemporary bathrooms.</p></div>
+          <div class="card"><div class="icon">◇</div><h3>Toughened Glass</h3><p>Premium toughened glass options for safety and modern design.</p></div>
+          <div class="card"><div class="icon">⌁</div><h3>Glass Railing</h3><p>Elegant glass railing solutions for stairs, balconies and terraces.</p></div>
+          <div class="card"><div class="icon">▣</div><h3>Sliding Windows</h3><p>Smooth aluminium sliding windows with clean finishing.</p></div>
+          <div class="card"><div class="icon">▤</div><h3>Shop Front Glass</h3><p>Attractive glass fronts designed to improve your shop appearance.</p></div>
+          <div class="card"><div class="icon">▥</div><h3>ACP / Aluminium Work</h3><p>Aluminium and ACP work for commercial and exterior applications.</p></div>
+          <div class="card"><div class="icon">+</div><h3>Custom Work</h3><p>Have a specific requirement? Contact us for a custom quotation.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="band">
+      <div class="wrap">
+        <div class="section-head"><small>OUR WORK</small><h2>Recent Projects</h2><p>Add your actual project photos here to showcase your workmanship.</p></div>
+        <div class="projects">
+          <div class="project"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80" alt="Glass window project"><span>Glass & Aluminium Windows</span></div>
+          <div class="project"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80" alt="Modern glass interior"><span>Office Glass Work</span></div>
+          <div class="project"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=80" alt="Modern doors and windows"><span>Doors & Windows</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap about">
+        <div>
+          <small style="color:#145dcc;font-weight:800;letter-spacing:2px">ABOUT US</small>
+          <h2>Vinayak Glass & Aluminium Works</h2>
+          <p>We provide glass and aluminium work solutions in Jodhpur for residential, commercial, office and shop requirements.</p>
+          <p>From measurement and material selection to installation and finishing, our focus is on quality workmanship and customer satisfaction.</p>
+          <div class="checks">
+            <div><span>✓</span>Quality Materials</div><div><span>✓</span>Professional Installation</div><div><span>✓</span>Clean Finishing</div><div><span>✓</span>Reasonable Pricing</div><div><span>✓</span>Jodhpur Local Service</div>
+          </div>
+        </div>
+        <div class="visual"><div><div class="glass"></div><h3 style="margin-top:18px">Precision Repair For Glass Surfaces</h3></div></div>
+      </div>
+    </section>
+
+    <section id="why" class="band">
+      <div class="wrap">
+        <div class="section-head"><small>WHY CHOOSE US</small><h2>Built Around Your Requirement</h2></div>
+        <div class="grid">
+          <div class="card"><div class="icon">✓</div><h3>Quality Work</h3><p>Attention to measurement, fitting and finishing.</p></div>
+          <div class="card"><div class="icon">₹</div><h3>Affordable Pricing</h3><p>Quotation based on your actual work requirement.</p></div>
+          <div class="card"><div class="icon">⏱</div><h3>On-Time Service</h3><p>Clear communication and planned installation.</p></div>
+          <div class="card"><div class="icon">★</div><h3>Customer Focus</h3><p>We aim for dependable service and satisfaction.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews">
+      <div class="wrap">
+        <div class="section-head"><small style="color:#ffd21a">CUSTOMER REVIEWS</small><h2>What Our Customers Say</h2></div>
+        <div class="review-grid">
+          <div class="review"><div class="stars">★★★★★</div><p>“Good quality glass and aluminium work with neat finishing.”</p><strong>— Customer Review</strong></div>
+          <div class="review"><div class="stars">★★★★★</div><p>“Professional work and good response. Recommended for local work.”</p><strong>— Customer Review</strong></div>
+          <div class="review"><div class="stars">★★★★★</div><p>“Work completed as discussed. Happy with the final finishing.”</p><strong>— Customer Review</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap contact">
+        <div>
+          <div class="section-head" style="text-align:left"><small>GET A FREE QUOTE</small><h2>Send Your Requirement</h2><p>Tell us what glass or aluminium work you need and we will contact you.</p></div>
+          <form class="form" onsubmit="sendWhatsApp(event)">
+            <input id="name" placeholder="Your Name" required>
+            <input id="phone" placeholder="Mobile Number" required>
+            <select id="service" required><option value="">Select Service</option><option>Aluminium Doors & Windows</option><option>Glass Doors</option><option>Glass Windows</option><option>Aluminium Partition</option><option>Office Glass Partition</option><option>Toughened Glass</option><option>Glass Railing</option><option>Shop Front Glass</option><option>Other</option></select>
+            <input id="location" placeholder="Your Location" required>
+            <textarea id="message" placeholder="Describe your requirement"></textarea>
+            <button class="btn btn-blue full" type="submit">➤ SEND REQUEST ON WHATSAPP</button>
+          </form>
+        </div>
+        <div class="contact-info">
+          <h2>We Are Here to Help You</h2>
+          <div class="contact-item"><div>📞</div><div><b>Call</b><a href="tel:+919660434421"><span>+91 96604 34421</span></a></div></div>
+          <div class="contact-item"><div>💬</div><div><b>WhatsApp</b><a href="https://wa.me/919660434421" target="_blank"><span>+91 96604 34421</span></a></div></div>
+          <div class="contact-item"><div>📍</div><div><b>Address</b><span>Behind New Kohinoor Cinema, Bank Colony, Gali No. 2, Masuriya, Jodhpur, Rajasthan</span></div></div>
+          <a class="btn btn-blue" style="margin-top:12px" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Behind+New+Kohinoor+Cinema+Bank+Colony+Gali+No+2+Masuriya+Jodhpur+Rajasthan">📍 OPEN GOOGLE MAPS</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="foot">
+      <div><img class="logo" src="logo.png" alt="Vinayak Glass & Aluminium Works" style="background:#fff;border-radius:6px;padding:4px"><p style="margin-top:12px">Quality Glass & Aluminium Work in Jodhpur.</p></div>
+      <div><h3>Quick Links</h3><a href="#home">Home</a><a href="#about">About Us</a><a href="#services">Services</a><a href="#work">Our Work</a><a href="#contact">Contact</a></div>
+      <div><h3>Contact</h3><a href="tel:+919660434421">📞 +91 96604 34421</a><a href="https://wa.me/919660434421" target="_blank">💬 WhatsApp</a><p>📍 Masuriya, Jodhpur, Rajasthan</p></div>
+    </div>
+    <div class="copy">© 2026 Vinayak Glass & Aluminium Works. All Rights Reserved.</div>
+  </footer>
+
+  <a class="whatsapp" href="https://wa.me/919660434421?text=Hello%20Vinayak%20Glass%20%26%20Aluminium%20Works,%20I%20need%20a%20quotation." target="_blank" aria-label="WhatsApp">◉</a>
+
+  <script>
+    function sendWhatsApp(e){
+      e.preventDefault();
+      const name=document.getElementById('name').value.trim();
+      const phone=document.getElementById('phone').value.trim();
+      const service=document.getElementById('service').value;
+      const location=document.getElementById('location').value.trim();
+      const message=document.getElementById('message').value.trim();
+      const text=`Hello Vinayak Glass & Aluminium Works,%0A%0AName: ${encodeURIComponent(name)}%0AMobile: ${encodeURIComponent(phone)}%0AService: ${encodeURIComponent(service)}%0ALocation: ${encodeURIComponent(location)}%0ARequirement: ${encodeURIComponent(message)}`;
+      window.open(`https://wa.me/919660434421?text=${text}`,'_blank');
+    }
+  </script>
+</body>
+</html>
